@@ -8,3 +8,5 @@ Basic functionalities:
 * Scoreboard
 * Map Drawn
 * Training Mode
+
+Uses Laravel REST API to supply data.
